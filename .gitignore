@@ -1,0 +1,10 @@
+# Ignora file compilati
+*.exe
+*.o
+
+# Cartelle IDE
+.vs/
+.vscode/
+
+# Cartella output
+output/
